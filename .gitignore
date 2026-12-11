@@ -1,0 +1,4 @@
+# Local Claude Code junction to .agents/skills (made on each machine, not committed)
+.claude/skills
+# Personal Claude Code settings (shared project settings live in .claude/settings.json)
+.claude/settings.local.json
