@@ -15,6 +15,11 @@ const QuerySchema = z.object({
   days: z.enum(["1", "7", "30", "90"]).transform((d) => Number(d) as 1 | 7 | 30 | 90).optional(),
   cursor: z.string().max(200).optional(),
   limit: z.coerce.number().int().min(1).max(50).default(25),
+  ids: z
+    .string()
+    .max(2000)
+    .transform((v) => v.split(",").map((x) => x.trim()).filter(Boolean).slice(0, 50))
+    .optional(),
 });
 
 export async function GET(req: NextRequest) {

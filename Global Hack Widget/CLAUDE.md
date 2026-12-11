@@ -45,3 +45,8 @@ Files the frameworks need that `implementation_plan.md` section 5.1 does not lis
 - `src/lib/pipeline/ingest.ts` (shared pipeline step used by the orchestrator and `/api/ingest/run`), `src/lib/llm.ts` (optional provider adapter), `src/lib/incident-repo.ts` (DB read helpers).
 - `src/components/workspace/Workspace.tsx` (client state for the page).
 - `tests/unit/collectors.test.ts` (parser, sanitizer and circuit-breaker tests) and `tests/fixtures/feeds/` (sample feed payloads).
+- `src/components/genui/ModuleFrame.tsx` (shared card chrome for the 7 modules).
+- `src/lib/pipeline/stage-b.ts` (Stage B classification and its 30-day cache) and `src/lib/pipeline/query-parser.ts` (deterministic and optional model query parsing for `/api/query`).
+- `src/lib/security/rate-limit.ts` (in-memory 20/min/IP limiter for `/api/query`).
+- `tests/unit/stage-b.test.ts`, `tests/unit/query-parser.test.ts`, `tests/unit/query-route.test.ts`, `tests/unit/rate-limit.test.ts`.
+- `tests/e2e/fixtures.ts` (fictional incidents and API mocks) and `tests/e2e/global-setup.ts` (migrates the e2e database).
