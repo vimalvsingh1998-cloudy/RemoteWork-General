@@ -1,0 +1,525 @@
+{
+ "_note": "Labelled relevance fixture (plan \u00a75.2). All breach and claim victims are fictional; real vendor names appear only in vulnerability or advisory scenarios. CVE numbers use the reserved-looking 2099 range so none match a real CVE.",
+ "cases": [
+  {
+   "id": "au-01",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "ransomlook_api",
+    "victimName": "Harbourline Freight",
+    "victimDomain": "harbourlinefreight.com.au",
+    "country": null,
+    "title": "Harbourline Freight listed on Akira leak site",
+    "summary": "A ransomware group claims to have attacked Harbourline Freight."
+   }
+  },
+  {
+   "id": "au-02",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "asd_acsc_rss",
+    "victimName": null,
+    "victimDomain": null,
+    "country": null,
+    "title": "Active exploitation of a remote access appliance flaw",
+    "summary": "ASD's ACSC is aware of ongoing exploitation affecting Australian organisations."
+   }
+  },
+  {
+   "id": "au-03",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "au_oaic_media",
+    "victimName": "Coralbay Health",
+    "victimDomain": null,
+    "country": null,
+    "title": "Statement on the Coralbay Health data breach investigation",
+    "summary": "The OAIC has opened an investigation into Coralbay Health Pty Ltd."
+   }
+  },
+  {
+   "id": "au-04",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "itnews_au_rss",
+    "victimName": "Wattle Credit",
+    "victimDomain": null,
+    "country": null,
+    "title": "Wattle Credit hit by cyber attack, customer data exposed",
+    "summary": "The lender said personal information of borrowers may have been accessed."
+   }
+  },
+  {
+   "id": "au-05",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "hibp_breaches",
+    "victimName": "Gumtree Outfitters",
+    "victimDomain": "gumtreeoutfitters.com.au",
+    "country": null,
+    "title": "Gumtree Outfitters data breach added to Have I Been Pwned",
+    "summary": "Email addresses and passwords were exposed."
+   }
+  },
+  {
+   "id": "au-06",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Southern Cross Grain Co",
+    "victimDomain": null,
+    "country": "AU",
+    "title": "Southern Cross Grain Co ransomware attack",
+    "summary": "Operations disrupted at the grain handler."
+   }
+  },
+  {
+   "id": "au-07",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Kookaburra University",
+    "victimDomain": "kookaburra.edu.au",
+    "country": null,
+    "title": "University in Queensland confirms data breach",
+    "summary": "The university said student records were accessed."
+   }
+  },
+  {
+   "id": "au-08",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "ransomware_live_pro",
+    "victimName": "Bluegum Legal",
+    "victimDomain": "bluegumlegal.com.au",
+    "country": "AU",
+    "title": "Bluegum Legal listed on a ransomware leak site",
+    "summary": ""
+   }
+  },
+  {
+   "id": "au-09",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Tasman Mutual",
+    "victimDomain": null,
+    "country": null,
+    "title": "Hackers breach Tasman Mutual, steal member data",
+    "summary": "Tasman Mutual told the OAIC and APRA it is investigating."
+   }
+  },
+  {
+   "id": "au-10",
+   "label": "AU",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Ironbark Councils",
+    "victimDomain": "ironbark.nsw.gov.au",
+    "country": null,
+    "title": "Ironbark Councils shared service outage after cyber attack",
+    "summary": ""
+   }
+  },
+  {
+   "id": "uk-01",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "uk_ncsc_rss",
+    "victimName": null,
+    "victimDomain": null,
+    "country": null,
+    "title": "NCSC urges organisations to patch exploited firewall flaw",
+    "summary": "UK organisations should apply updates now."
+   }
+  },
+  {
+   "id": "uk-02",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "uk_ico_enforcement",
+    "victimName": "Thameside Lettings Ltd",
+    "victimDomain": null,
+    "country": null,
+    "title": "Reprimand issued to Thameside Lettings Ltd",
+    "summary": "The ICO found the agency failed to secure tenant records."
+   }
+  },
+  {
+   "id": "uk-03",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "ransomlook_api",
+    "victimName": "Pennine Builders Merchants",
+    "victimDomain": "penninebm.co.uk",
+    "country": null,
+    "title": "Pennine Builders Merchants listed on Qilin leak site",
+    "summary": ""
+   }
+  },
+  {
+   "id": "uk-04",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Severnvale Diagnostics",
+    "victimDomain": null,
+    "country": null,
+    "title": "NHS trust pathology supplier hit by ransomware",
+    "summary": "Blood test services at several NHS hospitals were disrupted."
+   }
+  },
+  {
+   "id": "uk-05",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "hibp_breaches",
+    "victimName": "Albion Games",
+    "victimDomain": "albiongames.co.uk",
+    "country": null,
+    "title": "Albion Games data breach added to Have I Been Pwned",
+    "summary": ""
+   }
+  },
+  {
+   "id": "uk-06",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Caledonia Water",
+    "victimDomain": null,
+    "country": "GB",
+    "title": "Caledonia Water reports cyber incident",
+    "summary": ""
+   }
+  },
+  {
+   "id": "uk-07",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "ransomware_live_pro",
+    "victimName": "Fenland Academy Trust",
+    "victimDomain": "fenland.sch.uk",
+    "country": null,
+    "title": "Fenland Academy Trust listed on a ransomware leak site",
+    "summary": ""
+   }
+  },
+  {
+   "id": "uk-08",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Kingsway Home",
+    "victimDomain": null,
+    "country": null,
+    "title": "Retailer Kingsway Home says hackers stole UK customers' data",
+    "summary": "Payment cards stored in GBP accounts were not affected, it said."
+   }
+  },
+  {
+   "id": "uk-09",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Mercia Borough Council",
+    "victimDomain": "mercia.gov.uk",
+    "country": null,
+    "title": "Mercia Borough Council phishing breach",
+    "summary": ""
+   }
+  },
+  {
+   "id": "uk-10",
+   "label": "UK",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Highland Insurance Brokers",
+    "victimDomain": null,
+    "country": null,
+    "title": "Highland Insurance Brokers confirms breach",
+    "summary": "The broker has informed the Information Commissioner and the FCA."
+   }
+  },
+  {
+   "id": "us-au-01",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "cisa_kev_json",
+    "victimName": "Fortinet",
+    "victimDomain": null,
+    "country": null,
+    "title": "CVE-2099-10001: Fortinet FortiOS \u2014 Out-of-bounds Write",
+    "summary": "Fortinet FortiOS contains a flaw. Required action: apply mitigations."
+   }
+  },
+  {
+   "id": "us-au-02",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "cisa_kev_json",
+    "victimName": "Ivanti",
+    "victimDomain": null,
+    "country": null,
+    "title": "CVE-2099-10002: Ivanti Connect Secure \u2014 Authentication Bypass",
+    "summary": ""
+   }
+  },
+  {
+   "id": "us-au-03",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "cisa_kev_json",
+    "victimName": "Microsoft",
+    "victimDomain": null,
+    "country": null,
+    "title": "CVE-2099-10003: Microsoft Windows \u2014 Privilege Escalation",
+    "summary": ""
+   }
+  },
+  {
+   "id": "us-au-04",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": null,
+    "victimDomain": null,
+    "country": null,
+    "title": "Citrix NetScaler flaw exploited in attacks, patch now",
+    "summary": "Attackers are exploiting a new session hijacking bug."
+   }
+  },
+  {
+   "id": "us-au-05",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": null,
+    "victimDomain": null,
+    "country": null,
+    "title": "Progress MOVEit Transfer flaw under active exploitation",
+    "summary": ""
+   }
+  },
+  {
+   "id": "us-uk-06",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "ransomlook_api",
+    "victimName": "Ledgerline Payroll Inc",
+    "victimDomain": "ledgerlinepayroll.com",
+    "country": "US",
+    "title": "Ledgerline Payroll Inc listed on leak site",
+    "summary": "Ledgerline says Australian customers and UK customers use its platform."
+   }
+  },
+  {
+   "id": "us-uk-07",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Quillstack",
+    "victimDomain": "quillstack.io",
+    "country": "US",
+    "title": "US SaaS firm Quillstack confirms breach affecting customers worldwide",
+    "summary": "The company has notified the ICO and the OAIC."
+   }
+  },
+  {
+   "id": "us-au-08",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": null,
+    "victimDomain": null,
+    "country": null,
+    "title": "Okta warns customers of credential stuffing attacks",
+    "summary": "The identity provider said attackers targeted its customer sign-in pages."
+   }
+  },
+  {
+   "id": "us-uk-09",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Vaultnest",
+    "victimDomain": "vaultnest.com",
+    "country": "US",
+    "title": "Cloud backup provider Vaultnest outage after ransomware",
+    "summary": "Vaultnest serves UK customers and has a subsidiary in London; the NCSC is aware."
+   }
+  },
+  {
+   "id": "us-au-10",
+   "label": "US_SERVICING",
+   "expectRelevant": true,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": null,
+    "victimDomain": null,
+    "country": null,
+    "title": "CrowdStrike Falcon sensor update causes widespread outages",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-01",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "ransomlook_api",
+    "victimName": "Harlan County School District",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Harlan County School District listed on leak site",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-02",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "ransomware_live_pro",
+    "victimName": "City of Maple Falls",
+    "victimDomain": "maplefallswa.gov",
+    "country": "US",
+    "title": "City of Maple Falls listed on a ransomware leak site",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-03",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Prairie Trust Credit Union",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Ohio credit union says hackers stole member data",
+    "summary": "Prairie Trust Credit Union notified members in Ohio."
+   }
+  },
+  {
+   "id": "noise-04",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Sunrise Family Clinic",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Sunrise Family Clinic patient records exposed",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-05",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "hibp_breaches",
+    "victimName": "Bayou Bait Shop",
+    "victimDomain": "bayoubaitshop.com",
+    "country": null,
+    "title": "Bayou Bait Shop data breach added to Have I Been Pwned",
+    "summary": "Email addresses were exposed."
+   }
+  },
+  {
+   "id": "noise-06",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Lone Oak Sheriff Department",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Texas sheriff's office hit by ransomware attack",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-07",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "ransomlook_api",
+    "victimName": "Cedar Ridge Dental",
+    "victimDomain": "cedarridgedental.com",
+    "country": "US",
+    "title": "Cedar Ridge Dental listed on leak site",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-08",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "globalhackmap_snapshot",
+    "victimName": "Pinecrest Unified School District",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Pinecrest Unified School District confirms cyberattack",
+    "summary": ""
+   }
+  },
+  {
+   "id": "noise-09",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "bleepingcomputer_rss",
+    "victimName": "Dustbowl Haulage",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Regional US trucking firm Dustbowl Haulage discloses breach",
+    "summary": "The Kansas company said driver records were accessed."
+   }
+  },
+  {
+   "id": "noise-10",
+   "label": "US_NOISE",
+   "expectRelevant": false,
+   "input": {
+    "sourceName": "ransomware_live_pro",
+    "victimName": "Magnolia Township Water District",
+    "victimDomain": null,
+    "country": "US",
+    "title": "Magnolia Township Water District listed on a ransomware leak site",
+    "summary": ""
+   }
+  }
+ ]
+}

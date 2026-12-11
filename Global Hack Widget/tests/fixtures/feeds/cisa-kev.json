@@ -1,0 +1,4 @@
+{"catalogVersion":"2026.12.10","dateReleased":"2026-12-10T00:00:00.000Z","vulnerabilities":[
+{"cveID":"CVE-2099-30001","vendorProject":"Fortinet","product":"FortiOS","vulnerabilityName":"Out-of-bounds Write","dateAdded":"2026-12-09","shortDescription":"A sample flaw.","requiredAction":"Apply mitigations.","knownRansomwareCampaignUse":"Unknown"},
+{"cveID":"CVE-2099-30002","vendorProject":"Acme","product":"Widget","vulnerabilityName":"Old entry","dateAdded":"2025-01-01","shortDescription":"Too old for the first run.","requiredAction":"Patch."}
+]}

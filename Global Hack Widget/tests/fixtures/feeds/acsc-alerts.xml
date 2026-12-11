@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Alerts</title>
+<item><title>Critical vulnerability in remote access appliances</title><link>https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/sample-alert-one</link><description><![CDATA[<p>ASD's ACSC is aware of exploitation of CVE-2099-20001. Contact <a href="mailto:someone@example.com">someone@example.com</a> or call +61 2 9999 9999.</p>]]></description><pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate><guid>alert-one</guid></item>
+<item><title>Phishing campaign using collaboration tools</title><link>https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/sample-alert-two</link><description>Australian organisations are targeted.</description><pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate><guid>alert-two</guid></item>
+</channel></rss>

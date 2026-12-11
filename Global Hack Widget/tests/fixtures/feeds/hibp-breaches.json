@@ -1,0 +1,5 @@
+[
+{"Name":"SampleShop","Title":"Sample Shop","Domain":"sampleshop.com.au","BreachDate":"2026-11-20","AddedDate":"2026-12-05T10:00:00Z","PwnCount":12000,"Description":"Sample breach.","DataClasses":["Email addresses","Passwords","Physical addresses"],"IsVerified":true,"IsFabricated":false,"IsSpamList":false,"IsRetired":false},
+{"Name":"SpamThing","Title":"Spam Thing","Domain":"","BreachDate":"2026-11-01","AddedDate":"2026-12-06T10:00:00Z","PwnCount":5,"Description":"A spam list.","DataClasses":["Email addresses"],"IsVerified":false,"IsFabricated":false,"IsSpamList":true,"IsRetired":false},
+{"Name":"Unverified","Title":"Unverified Site","Domain":"unverified.example","BreachDate":"2026-11-01","AddedDate":"2026-12-07T10:00:00Z","PwnCount":900,"Description":"Not verified.","DataClasses":["Passwords"],"IsVerified":false,"IsFabricated":false,"IsSpamList":false,"IsRetired":false}
+]
