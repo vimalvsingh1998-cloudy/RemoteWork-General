@@ -10,6 +10,9 @@ This directory holds the curated `agentskills.io`-standard skills for `RemoteWor
 - **`using-superpowers`** — Disciplined skill invocation & process-first rule (upstream: `obra/superpowers`)
 - **`verification-before-completion`** — Mandatory fresh command evidence before claiming completion (upstream: `obra/superpowers`)
 
+## Included Project-Workflow Skills
+- **`repo-scaffold-guard`** — Locks a project's root folder, enforces the planned file tree and milestone-by-milestone build order, and audits for stray files during multi-project scaffolding (written for the Global Hack Widget build; repo-local, no upstream)
+
 ## Included UI/UX Design Skills
 - **`ui-ux-pro-max`** — Searchable UI/UX design guidance (styles, palettes, font pairings, UX and accessibility rules, per-stack advice) with local Python search scripts, standard library only (upstream: `nextlevelbuilder/ui-ux-pro-max-skill`, pinned commit `95b29e8302d486bb41278b3e0d3602637d7e059a`; main skill only, `scripts/tests/` and the sibling `design`, `brand`, `banner-design`, `design-system`, `slides`, `ui-styling` skills deliberately left out)
 
