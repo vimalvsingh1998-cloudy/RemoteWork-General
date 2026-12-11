@@ -13,6 +13,7 @@ import {
 import { canonicalKey, findMatch, normalizeDomain, promoteTier, tierRank } from "./deduplicator";
 import { findVendorInText, matchFootprint, type FootprintIndex } from "./footprint-resolver";
 import { scoreStageA, type RelevanceResult } from "./relevance-engine";
+import { applyStageB, classifyFootprint, type ClassifyOptions } from "./stage-b";
 
 const WINDOW_MS = 14 * 86_400_000;
 const SOURCE_LABEL: Record<NormalizedItem["sourceName"], string> = {
@@ -107,11 +108,27 @@ export function assessItem(raw: NormalizedItem, index: FootprintIndex) {
   return { item, footprint, normalizedDomain, relevance: scoreStageA(item, footprint) };
 }
 
-export async function ingestItems(db: DB, rawItems: NormalizedItem[], index: FootprintIndex, now = new Date()): Promise<IngestCounts> {
+export interface IngestOptions {
+  /** Run Stage B for ambiguous items. Defaults to true; a no-key setup returns null and Stage A stands. */
+  stageB?: boolean;
+  /** Injectable LLM and env for Stage B (tests). */
+  stageBOptions?: Omit<ClassifyOptions, "now">;
+}
+
+export async function ingestItems(
+  db: DB,
+  rawItems: NormalizedItem[],
+  index: FootprintIndex,
+  now = new Date(),
+  options: IngestOptions = {},
+): Promise<IngestCounts> {
   const counts: IngestCounts = { fetched: rawItems.length, inserted: 0, merged: 0, duplicates: 0 };
   const nowIso = now.toISOString();
+  const stageB = options.stageB ?? true;
   for (const raw of rawItems) {
-    const { item, footprint, normalizedDomain, relevance } = assessItem(raw, index);
+    const assessed = assessItem(raw, index);
+    const { item, footprint, normalizedDomain } = assessed;
+    let relevance = assessed.relevance;
     const seen = await db
       .select({ id: sourceObservations.id })
       .from(sourceObservations)
@@ -120,6 +137,14 @@ export async function ingestItems(db: DB, rawItems: NormalizedItem[], index: Foo
     if (seen.length) {
       counts.duplicates += 1;
       continue;
+    }
+    if (stageB && relevance.needsStageB && normalizedDomain) {
+      const llmFootprint = await classifyFootprint(
+        db,
+        { domain: normalizedDomain, name: item.victimName, context: `${item.title}\n${item.summary}`, country: item.country },
+        { ...options.stageBOptions, now },
+      );
+      relevance = applyStageB(relevance, llmFootprint);
     }
     const facts = splitFacts(item);
     const tier = item.denial ? "DISPUTED" : item.tierHint;
