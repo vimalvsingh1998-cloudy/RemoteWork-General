@@ -1,0 +1,4 @@
+{"generatedAt":"2026-12-10T00:00:00.000Z","incidents":[
+{"id":"ghm-1","victim":"Caledonia Water","domain":"caledoniawater.co.uk","sector":"Utilities","type":"ransomware","status":"Claimed","title":"Caledonia Water ransomware claim","summary":"Group claims attack.","actor":"Play","cves":[],"country":"GB","date":"2026-12-07","updated":"2026-12-08T00:00:00Z","sources":["https://example.org/report"],"recordsClaimed":"40000"},
+{"id":"ghm-2","victim":"Ironbark Councils","domain":"ironbark.nsw.gov.au","sector":"Government","type":"breach","status":"Confirmed","title":"Ironbark Councils confirms data breach","summary":"Council confirmed exposure of rates records.","country":"AU","date":"2026-12-06","sources":[{"url":"https://example.org/statement"}],"records":1200}
+]}
